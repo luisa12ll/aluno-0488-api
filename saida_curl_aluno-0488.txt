@@ -1,0 +1,59 @@
+### curl -v /health (aluno-0488)
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying [::1]:8080...
+* Immediate connect fail for ::1: Cannot assign requested address
+*   Trying 127.0.0.1:8080...
+* Connected to localhost (127.0.0.1) port 8080
+> GET /health HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+< HTTP/1.1 200 OK
+< Server: Werkzeug/3.1.9 Python/3.12.3
+< Date: Mon, 21 Dec 2026 12:08:59 GMT
+< Content-Type: application/json
+< Content-Length: 43
+< X-Aluno: 0488
+< Connection: close
+< 
+{ [43 bytes data]
+100    43  100    43    0     0  14951      0 --:--:-- --:--:-- --:--:-- 21500
+* Closing connection
+{"servico":"aluno-0488-api","status":"ok"}
+
+
+### curl -v PUT sem o campo nome (aluno-0488)
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying [::1]:8080...
+* Immediate connect fail for ::1: Cannot assign requested address
+*   Trying 127.0.0.1:8080...
+* Connected to localhost (127.0.0.1) port 8080
+> PUT /clientes/99 HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.5.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 29
+> 
+} [29 bytes data]
+< HTTP/1.1 400 BAD REQUEST
+< Server: Werkzeug/3.1.9 Python/3.12.3
+< Date: Mon, 21 Dec 2026 12:08:59 GMT
+< Content-Type: application/json
+< Content-Length: 75
+< X-Aluno: 0488
+< Connection: close
+< 
+{ [75 bytes data]
+100   104  100    75  100    29  31043  12003 --:--:-- --:--:-- --:--:-- 52000
+* Closing connection
+{"erro":"campo 'nome' \u00e9 obrigat\u00f3rio","servico":"aluno-0488-api"}
