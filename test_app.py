@@ -1,7 +1,7 @@
 import pytest
 from app import app, ALUNO
 
-ALUNO_ID = "0000"   # 4 últimos dígitos da matrícula
+ALUNO_ID = "0488"   # 4 últimos dígitos da matrícula
 
 
 @pytest.fixture
