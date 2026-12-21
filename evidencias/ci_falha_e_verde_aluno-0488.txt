@@ -1,0 +1,485 @@
+== 1) FALHA - run 50803793745 - horarios UTC ==
+testes-aluno-0488	Set up job	﻿2026-12-21T12:46:52.3276296Z Current runner version: '2.338.2'
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3301298Z ##[group]Runner Image Provisioner
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3302179Z Hosted Compute Agent
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3302772Z Version: 20261207.648
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3303362Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3304033Z Build Date: 2026-12-07T12:11:09Z
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3304646Z Worker ID: {798a5054-6e9a-4ce4-b465-9b88ef8524da}
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3305656Z Region: westus3
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3306182Z Cloud: Azure
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3306659Z ##[endgroup]
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3308145Z ##[group]Operating System
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3308717Z Ubuntu
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3309216Z 26.04.1
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3309743Z LTS
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3310187Z ##[endgroup]
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3310717Z ##[group]Runner Image
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3311255Z Image: ubuntu-26.04
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3311831Z Version: 20261214.36.1
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3312808Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3314447Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3315532Z ##[endgroup]
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3316690Z ##[group]GITHUB_TOKEN Permissions
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3318807Z Contents: read
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3319389Z Metadata: read
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3319914Z Packages: read
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3320412Z ##[endgroup]
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3322850Z Secret source: Actions
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3323712Z Cache mode: write
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3324391Z Prepare workflow directory
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3646978Z Prepare all required actions
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.3720539Z Getting action download info
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.7720415Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+testes-aluno-0488	Set up job	2026-12-21T12:46:52.8718088Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+testes-aluno-0488	Set up job	2026-12-21T12:46:53.0133965Z Complete job name: testes-aluno-0488
+testes-aluno-0488	Run actions/checkout@v4	﻿2026-12-21T12:46:53.0957779Z ##[group]Run actions/checkout@v4
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0959005Z with:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0959624Z   repository: luisa12ll/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0963807Z   token: ***
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0964361Z   ssh-strict: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0965272Z   ssh-user: git
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0965894Z   persist-credentials: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0966524Z   clean: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0967131Z   sparse-checkout-cone-mode: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0967782Z   fetch-depth: 1
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0968343Z   fetch-tags: false
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0968930Z   show-progress: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0969524Z   lfs: false
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0970123Z   submodules: false
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0970711Z   set-safe-directory: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0971342Z   allow-unsafe-pr-checkout: false
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.0972352Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2214110Z Syncing repository: luisa12ll/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2217528Z ##[group]Getting Git version info
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2219266Z Working directory is '/home/runner/work/aluno-0488-api/aluno-0488-api'
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2222072Z [command]/usr/bin/git version
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2223747Z git version 2.56.1
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2228111Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2235182Z Temporarily overriding HOME='/home/runner/work/_temp/e12493b2-91b3-44ce-97f8-0682288510cc' before making global git config changes
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2237981Z Adding repository directory to the temporary git global config as a safe directory
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2240576Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aluno-0488-api/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2244306Z Deleting the contents of '/home/runner/work/aluno-0488-api/aluno-0488-api'
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2246896Z ##[group]Initializing the repository
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2248604Z [command]/usr/bin/git init /home/runner/work/aluno-0488-api/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2336610Z hint: Using 'master' as the name for the initial branch. This default branch name
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2338583Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2340012Z hint: to use in all of your new repositories, which will suppress this warning,
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2341001Z hint: call:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2341586Z hint:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2343521Z hint: 	git config --global init.defaultBranch <name>
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2345169Z hint:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2346619Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2348704Z hint: 'development'. The just-created branch can be renamed via this command:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2350267Z hint:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2351262Z hint: 	git branch -m <name>
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2352305Z hint:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2353731Z hint: Disable this message with "git config set advice.defaultBranchName false"
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2356633Z Initialized empty Git repository in /home/runner/work/aluno-0488-api/aluno-0488-api/.git/
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2360420Z [command]/usr/bin/git remote add origin https://github.com/luisa12ll/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2422776Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2424761Z ##[group]Disabling automatic garbage collection
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2429509Z [command]/usr/bin/git config --local gc.auto 0
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2460708Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2462899Z ##[group]Setting up auth
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2468270Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2506636Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2918683Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.2959002Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.3198233Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.3227826Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.3445845Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.3483458Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.3485387Z ##[group]Fetching the repository
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.3491675Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +32528a5b5a4ab72374a15dd709c289b8d0750729:refs/remotes/origin/main
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.7464714Z From https://github.com/luisa12ll/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.7467016Z  * [new ref]         32528a5b5a4ab72374a15dd709c289b8d0750729 -> origin/main
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.7469442Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.7470291Z ##[group]Determining the checkout info
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.7471454Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.7472025Z [command]/usr/bin/git sparse-checkout disable
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.8007842Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.8039742Z ##[group]Checking out the ref
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.8081539Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.8482487Z Switched to a new branch 'main'
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.8489411Z branch 'main' set up to track 'origin/main'.
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.8502170Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.8553480Z [command]/usr/bin/git log -1 --format=%H
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:46:53.8574835Z 32528a5b5a4ab72374a15dd709c289b8d0750729
+testes-aluno-0488	Run actions/setup-python@v5	﻿2026-12-21T12:46:53.9170263Z ##[group]Run actions/setup-python@v5
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:53.9170950Z with:
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:53.9171414Z   python-version: 3.12
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:53.9171932Z   check-latest: false
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:53.9175933Z   token: ***
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:53.9176434Z   update-environment: true
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:53.9177165Z   allow-prereleases: false
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:53.9177705Z   freethreaded: false
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:53.9178213Z ##[endgroup]
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:54.0519896Z ##[group]Installed versions
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:54.0658651Z (node:2320) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:54.0660083Z (Use `node --trace-deprecation ...` to show where the warning was created)
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:54.0661408Z Successfully set up CPython (3.12.16)
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:46:54.0662960Z ##[endgroup]
+testes-aluno-0488	Instala dependências	﻿2026-12-21T12:46:54.0788594Z ##[group]Run pip install -r requirements.txt pytest
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0789394Z ^[[36;1mpip install -r requirements.txt pytest^[[0m
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0827582Z shell: /usr/bin/bash -e {0}
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0828119Z env:
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0828603Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0829403Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0830160Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0830880Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0831578Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0832285Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.0832886Z ##[endgroup]
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.7774695Z Collecting pytest
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8079738Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8244687Z Collecting flask (from -r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8280173Z   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8387993Z Collecting iniconfig>=2 (from pytest)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8420237Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8553611Z Collecting packaging>=24 (from pytest)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8584817Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8687026Z Collecting pluggy<2,>=1.6 (from pytest)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8726497Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8872821Z Collecting pygments>=2.15 (from pytest)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.8908533Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.9011381Z Collecting blinker>=1.9.0 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.9043224Z   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.9208030Z Collecting click>=8.1.3 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.9240748Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.9342163Z Collecting itsdangerous>=2.2.0 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.9369128Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.9484246Z Collecting jinja2>=3.1.2 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:54.9515240Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0102920Z Collecting markupsafe>=2.1.1 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0137729Z   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0299724Z Collecting werkzeug>=3.1.0 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0335801Z   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0429695Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0533926Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0581958Z Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0636400Z Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0688742Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0749301Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0798779Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0849865Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0900462Z Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.0949233Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.1000370Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.1106586Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 176.8 MB/s  0:00:00
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.1142224Z Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:55.1987920Z Installing collected packages: pygments, pluggy, packaging, markupsafe, itsdangerous, iniconfig, click, blinker, werkzeug, pytest, jinja2, flask
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:56.4873708Z 
+testes-aluno-0488	Instala dependências	2026-12-21T12:46:56.4890549Z Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 werkzeug-3.1.9
+testes-aluno-0488	Roda os testes (aluno-0488)	﻿2026-12-21T12:46:56.5553827Z ##[group]Run pytest -v
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5554189Z ^[[36;1mpytest -v^[[0m
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5582391Z shell: /usr/bin/bash -e {0}
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5582680Z env:
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5582962Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5583410Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5583844Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5584228Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5584617Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5585176Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.5585527Z ##[endgroup]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.7891346Z ============================= test session starts ==============================
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.7892490Z platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.7893712Z cachedir: .pytest_cache
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.7894245Z rootdir: /home/runner/work/aluno-0488-api/aluno-0488-api
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.8911043Z collecting ... collected 4 items
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.8911511Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9073211Z test_app.py::test_aluno_id FAILED                                        [ 25%]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9134009Z test_app.py::test_health FAILED                                          [ 50%]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9163183Z test_app.py::test_put_sem_nome_retorna_400 FAILED                        [ 75%]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9352347Z test_app.py::test_put_com_nome_retorna_200 PASSED                        [100%]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9353063Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9353355Z =================================== FAILURES ===================================
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9354234Z ________________________________ test_aluno_id _________________________________
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9354725Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9354925Z     def test_aluno_id():
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9355582Z >       assert ALUNO == ALUNO_ID
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9356147Z E       AssertionError: assert '0488' == '0000'
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9356699Z E         
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9357065Z E         - 0000
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9357433Z E         + 0488
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9357644Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9357851Z test_app.py:15: AssertionError
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9358501Z _________________________________ test_health __________________________________
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9359074Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9359303Z client = <FlaskClient <Flask 'aluno-0488-api'>>
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9359692Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9359880Z     def test_health(client):
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9360431Z         resp = client.get("/health")
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9360946Z         assert resp.status_code == 200
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9361596Z >       assert resp.get_json()["servico"] == f"aluno-{ALUNO_ID}-api"
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9362387Z E       AssertionError: assert 'aluno-0488-api' == 'aluno-0000-api'
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9363442Z E         
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9363809Z E         - aluno-0000-api
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9364237Z E         ?        ^^^
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9364623Z E         + aluno-0488-api
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9365237Z E         ?        ^^^
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9365480Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9365677Z test_app.py:21: AssertionError
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9366247Z ________________________ test_put_sem_nome_retorna_400 _________________________
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9366736Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9366959Z client = <FlaskClient <Flask 'aluno-0488-api'>>
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9367337Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9367558Z     def test_put_sem_nome_retorna_400(client):
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9368264Z         resp = client.put("/clientes/99", json={"email": "teste@exemplo.com"})
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9368968Z         assert resp.status_code == 400
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9369515Z >       assert resp.headers["X-Aluno"] == ALUNO_ID
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9370076Z E       AssertionError: assert '0488' == '0000'
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9370598Z E         
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9370969Z E         - 0000
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9371678Z E         + 0488
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9371893Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9372093Z test_app.py:28: AssertionError
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9372656Z =========================== short test summary info ============================
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9373514Z FAILED test_app.py::test_aluno_id - AssertionError: assert '0488' == '0000'
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9374243Z   
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9374568Z   - 0000
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9374916Z   + 0488
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9375769Z FAILED test_app.py::test_health - AssertionError: assert 'aluno-0488-api' == 'aluno-0000-api'
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9376537Z   
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9376876Z   - aluno-0000-api
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9377253Z   ?        ^^^
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9377834Z   + aluno-0488-api
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9378255Z   ?        ^^^
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9378942Z FAILED test_app.py::test_put_sem_nome_retorna_400 - AssertionError: assert '0488' == '0000'
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9379700Z   
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9380033Z   - 0000
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9380393Z   + 0488
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9380860Z ========================= 3 failed, 1 passed in 0.13s ==========================
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:46:56.9745972Z ##[error]Process completed with exit code 1.
+testes-aluno-0488	Post Run actions/checkout@v4	﻿2026-12-21T12:46:56.9877606Z Post job cleanup.
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.0691312Z [command]/usr/bin/git version
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.0729223Z git version 2.56.1
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.0766569Z Temporarily overriding HOME='/home/runner/work/_temp/620d488f-ed4e-4ca5-8635-7cd3ddc09e72' before making global git config changes
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.0767914Z Adding repository directory to the temporary git global config as a safe directory
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.0772905Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aluno-0488-api/aluno-0488-api
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.0811021Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.0843803Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.1109210Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.1131077Z http.https://github.com/.extraheader
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.1142020Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.1172138Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.1428073Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:46:57.1458475Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+testes-aluno-0488	Complete job	﻿2026-12-21T12:46:57.1818173Z Cleaning up orphan processes
+testes-aluno-0488	Complete job	2026-12-21T12:46:57.2123919Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+
+== 2) VERDE - run 50804052654 - horarios UTC ==
+testes-aluno-0488	Set up job	﻿2026-12-21T12:48:29.3672342Z Current runner version: '2.338.2'
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3689206Z ##[group]Runner Image Provisioner
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3690193Z Hosted Compute Agent
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3690646Z Version: 20261207.648
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3691088Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3691625Z Build Date: 2026-12-07T12:11:09Z
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3692106Z Worker ID: {bd8cafbe-8876-4205-98c8-cdb8bcc3c732}
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3692660Z Region: us-east-1
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3693107Z Cloud: AWS
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3693483Z ##[endgroup]
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3694492Z ##[group]Operating System
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3694934Z Ubuntu
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3695308Z 26.04.1
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3695696Z LTS
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3696061Z ##[endgroup]
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3696444Z ##[group]Runner Image
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3696865Z Image: ubuntu-26.04
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3697283Z Version: 20261214.36.1
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3698076Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3699286Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3700140Z ##[endgroup]
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3701059Z ##[group]GITHUB_TOKEN Permissions
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3702823Z Contents: read
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3703209Z Metadata: read
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3703853Z Packages: read
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3704268Z ##[endgroup]
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3706206Z Secret source: Actions
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3706869Z Cache mode: write
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3707418Z Prepare workflow directory
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3930666Z Prepare all required actions
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.3981136Z Getting action download info
+testes-aluno-0488	Set up job	2026-12-21T12:48:29.6463855Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+testes-aluno-0488	Set up job	2026-12-21T12:48:30.5004852Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+testes-aluno-0488	Set up job	2026-12-21T12:48:30.7666867Z Complete job name: testes-aluno-0488
+testes-aluno-0488	Run actions/checkout@v4	﻿2026-12-21T12:48:30.8273747Z ##[group]Run actions/checkout@v4
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8274519Z with:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8274958Z   repository: luisa12ll/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8278378Z   token: ***
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8278802Z   ssh-strict: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8279272Z   ssh-user: git
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8279951Z   persist-credentials: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8280506Z   clean: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8280930Z   sparse-checkout-cone-mode: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8281463Z   fetch-depth: 1
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8281984Z   fetch-tags: false
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8282447Z   show-progress: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8282934Z   lfs: false
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8283363Z   submodules: false
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8283825Z   set-safe-directory: true
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8284317Z   allow-unsafe-pr-checkout: false
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.8284992Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9057716Z Syncing repository: luisa12ll/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9060198Z ##[group]Getting Git version info
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9061427Z Working directory is '/home/runner/work/aluno-0488-api/aluno-0488-api'
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9063079Z [command]/usr/bin/git version
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9066640Z git version 2.56.1
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9080516Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9091313Z Temporarily overriding HOME='/home/runner/work/_temp/7bba2a7f-5078-4057-9280-24f61e25b6d9' before making global git config changes
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9093663Z Adding repository directory to the temporary git global config as a safe directory
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9095226Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aluno-0488-api/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9185659Z Deleting the contents of '/home/runner/work/aluno-0488-api/aluno-0488-api'
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9188612Z ##[group]Initializing the repository
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:30.9192276Z [command]/usr/bin/git init /home/runner/work/aluno-0488-api/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0364969Z hint: Using 'master' as the name for the initial branch. This default branch name
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0366086Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0366963Z hint: to use in all of your new repositories, which will suppress this warning,
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0367548Z hint: call:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0367930Z hint:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0368391Z hint: 	git config --global init.defaultBranch <name>
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0368882Z hint:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0369358Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0370263Z hint: 'development'. The just-created branch can be renamed via this command:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0370918Z hint:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0371310Z hint: 	git branch -m <name>
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0371741Z hint:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0372253Z hint: Disable this message with "git config set advice.defaultBranchName false"
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0388537Z Initialized empty Git repository in /home/runner/work/aluno-0488-api/aluno-0488-api/.git/
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0396673Z [command]/usr/bin/git remote add origin https://github.com/luisa12ll/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0463909Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0464868Z ##[group]Disabling automatic garbage collection
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0465869Z [command]/usr/bin/git config --local gc.auto 0
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0488679Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0490186Z ##[group]Setting up auth
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0492933Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.0515277Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.3762780Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.3787719Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.3960865Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.3985969Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.4152500Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.4179914Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.4181605Z ##[group]Fetching the repository
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.4186886Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ba17aa39ab67c4dcb2a9fd31900ae812834f988f:refs/remotes/origin/main
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8284771Z From https://github.com/luisa12ll/aluno-0488-api
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8287206Z  * [new ref]         ba17aa39ab67c4dcb2a9fd31900ae812834f988f -> origin/main
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8293602Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8296420Z ##[group]Determining the checkout info
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8299563Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8301248Z [command]/usr/bin/git sparse-checkout disable
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8355403Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8378073Z ##[group]Checking out the ref
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8380418Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8458602Z Switched to a new branch 'main'
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8468807Z branch 'main' set up to track 'origin/main'.
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8473916Z ##[endgroup]
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8517463Z [command]/usr/bin/git log -1 --format=%H
+testes-aluno-0488	Run actions/checkout@v4	2026-12-21T12:48:31.8534076Z ba17aa39ab67c4dcb2a9fd31900ae812834f988f
+testes-aluno-0488	Run actions/setup-python@v5	﻿2026-12-21T12:48:31.8810476Z ##[group]Run actions/setup-python@v5
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:31.8811453Z with:
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:31.8812204Z   python-version: 3.12
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:31.8812998Z   check-latest: false
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:31.8820928Z   token: ***
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:31.8821707Z   update-environment: true
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:31.8822727Z   allow-prereleases: false
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:31.8823598Z   freethreaded: false
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:31.8824380Z ##[endgroup]
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:31.9808055Z ##[group]Installed versions
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:32.3041560Z (node:2303) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:32.3042762Z (Use `node --trace-deprecation ...` to show where the warning was created)
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:32.3043447Z Successfully set up CPython (3.12.16)
+testes-aluno-0488	Run actions/setup-python@v5	2026-12-21T12:48:32.3044249Z ##[endgroup]
+testes-aluno-0488	Instala dependências	﻿2026-12-21T12:48:32.3154685Z ##[group]Run pip install -r requirements.txt pytest
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.3155337Z ^[[36;1mpip install -r requirements.txt pytest^[[0m
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.6596041Z shell: /usr/bin/bash -e {0}
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.6596381Z env:
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.6596697Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.6597191Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.6597594Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.6597984Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.6598344Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.6598700Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:32.6599021Z ##[endgroup]
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.8741347Z Collecting pytest
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.8898877Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9015060Z Collecting flask (from -r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9041252Z   Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9118978Z Collecting iniconfig>=2 (from pytest)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9143098Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9247015Z Collecting packaging>=24 (from pytest)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9268564Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9357671Z Collecting pluggy<2,>=1.6 (from pytest)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9387479Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9502313Z Collecting pygments>=2.15 (from pytest)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9537330Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9624041Z Collecting blinker>=1.9.0 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9652786Z   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9757349Z Collecting click>=8.1.3 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9784090Z   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9856289Z Collecting itsdangerous>=2.2.0 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9890924Z   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:36.9979975Z Collecting jinja2>=3.1.2 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0008351Z   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0446667Z Collecting markupsafe>=2.1.1 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0474850Z   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0586867Z Collecting werkzeug>=3.1.0 (from flask->-r requirements.txt (line 1))
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0614043Z   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0678609Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0764015Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0801208Z Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0841936Z Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0880660Z Downloading click-8.5.1-py3-none-any.whl (126 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0923198Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.0957844Z Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.1007174Z Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.1046693Z Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.1079171Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.1124684Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.1527679Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 268.7 MB/s  0:00:00
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.1555565Z Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:37.4288872Z Installing collected packages: pygments, pluggy, packaging, markupsafe, itsdangerous, iniconfig, click, blinker, werkzeug, pytest, jinja2, flask
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:38.3808637Z 
+testes-aluno-0488	Instala dependências	2026-12-21T12:48:38.3820922Z Successfully installed blinker-1.9.0 click-8.5.1 flask-3.1.3 iniconfig-2.3.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 werkzeug-3.1.9
+testes-aluno-0488	Roda os testes (aluno-0488)	﻿2026-12-21T12:48:38.4365975Z ##[group]Run pytest -v
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4366289Z ^[[36;1mpytest -v^[[0m
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4393631Z shell: /usr/bin/bash -e {0}
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4393991Z env:
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4394284Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4394672Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4395050Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4395392Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4395756Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4396111Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:38.4396401Z ##[endgroup]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.1017169Z ============================= test session starts ==============================
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.1017753Z platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.1018430Z cachedir: .pytest_cache
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.1018746Z rootdir: /home/runner/work/aluno-0488-api/aluno-0488-api
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.2309998Z collecting ... collected 4 items
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.2310822Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.2315734Z test_app.py::test_aluno_id PASSED                                        [ 25%]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.2346318Z test_app.py::test_health PASSED                                          [ 50%]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.2356104Z test_app.py::test_put_sem_nome_retorna_400 PASSED                        [ 75%]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.2514953Z test_app.py::test_put_com_nome_retorna_200 PASSED                        [100%]
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.2515673Z 
+testes-aluno-0488	Roda os testes (aluno-0488)	2026-12-21T12:48:39.2515967Z ============================== 4 passed in 0.14s ===============================
+testes-aluno-0488	Post Run actions/setup-python@v5	﻿2026-12-21T12:48:39.2922866Z Post job cleanup.
+testes-aluno-0488	Post Run actions/setup-python@v5	2026-12-21T12:48:39.3780810Z (node:2338) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+testes-aluno-0488	Post Run actions/setup-python@v5	2026-12-21T12:48:39.3781703Z (Use `node --trace-deprecation ...` to show where the warning was created)
+testes-aluno-0488	Post Run actions/checkout@v4	﻿2026-12-21T12:48:39.3945047Z Post job cleanup.
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.4629554Z [command]/usr/bin/git version
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.4663936Z git version 2.56.1
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.4694534Z Temporarily overriding HOME='/home/runner/work/_temp/f96048bc-20e1-4865-9391-671d97d1dbc4' before making global git config changes
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.4695481Z Adding repository directory to the temporary git global config as a safe directory
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.4699321Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aluno-0488-api/aluno-0488-api
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.4730145Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.4753504Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.5000883Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.5002077Z http.https://github.com/.extraheader
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.5003558Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.5030623Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.5252521Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+testes-aluno-0488	Post Run actions/checkout@v4	2026-12-21T12:48:39.5286987Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+testes-aluno-0488	Complete job	﻿2026-12-21T12:48:39.5613107Z Cleaning up orphan processes
+testes-aluno-0488	Complete job	2026-12-21T12:48:39.5867703Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
