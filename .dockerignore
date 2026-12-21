@@ -1,0 +1,13 @@
+.git
+.github
+.venv
+__pycache__/
+*.pyc
+*.log
+.env
+*.env
+evidencias/
+test_app.py
+saida_curl_aluno-0488.txt
+Dockerfile
+.dockerignore

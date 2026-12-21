@@ -1,0 +1,99 @@
+### Lab 3 - aluno-0488 - gerado em 2026-12-21T13:28:19Z (UTC)
+
+### Dockerfile
+# Lab 3 - aluno-0488
+FROM python:3.12-slim
+LABEL aluno="0488"
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+WORKDIR /app
+# dependencias primeiro: camada em cache enquanto requirements.txt nao mudar
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+# usuario sem privilegios
+RUN useradd --create-home --uid 10488 appuser
+COPY --chown=appuser:appuser app.py .
+USER appuser
+EXPOSE 8080
+CMD ["python", "app.py"]
+
+### .dockerignore
+.git
+.github
+.venv
+__pycache__/
+*.pyc
+*.log
+.env
+*.env
+evidencias/
+test_app.py
+saida_curl_aluno-0488.txt
+Dockerfile
+.dockerignore
+
+### $ docker images minha-app-cloud:0488-v1
+IMAGE                     ID             DISK USAGE   CONTENT SIZE   EXTRA
+minha-app-cloud:0488-v1   5ec6066a4d9c        185MB         44.9MB   U    
+
+### $ docker history minha-app-cloud:0488-v1
+IMAGE          CREATED          CREATED BY                                      SIZE      COMMENT
+5ec6066a4d9c   5 seconds ago    CMD ["python" "app.py"]                         0B        buildkit.dockerfile.v0
+<missing>      5 seconds ago    EXPOSE 8080/tcp                                 0B        buildkit.dockerfile.v0
+<missing>      5 seconds ago    USER appuser                                    0B        buildkit.dockerfile.v0
+<missing>      5 seconds ago    COPY --chown=appuser:appuser app.py . # buil…   12.3kB    buildkit.dockerfile.v0
+<missing>      6 seconds ago    RUN /bin/sh -c useradd --create-home --uid 1…   69.6kB    buildkit.dockerfile.v0
+<missing>      6 seconds ago    RUN /bin/sh -c pip install --no-cache-dir -r…   5.67MB    buildkit.dockerfile.v0
+<missing>      10 seconds ago   COPY requirements.txt . # buildkit              12.3kB    buildkit.dockerfile.v0
+<missing>      10 seconds ago   WORKDIR /app                                    8.19kB    buildkit.dockerfile.v0
+<missing>      10 seconds ago   ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFER…   0B        buildkit.dockerfile.v0
+<missing>      10 seconds ago   LABEL aluno=0488                                0B        buildkit.dockerfile.v0
+<missing>      2 days ago       CMD ["python3"]                                 0B        buildkit.dockerfile.v0
+<missing>      2 days ago       RUN /bin/sh -c set -eux;  for src in idle3 p…   16.4kB    buildkit.dockerfile.v0
+<missing>      2 days ago       RUN /bin/sh -c set -eux;   savedAptMark="$(a…   41.4MB    buildkit.dockerfile.v0
+<missing>      2 days ago       ENV PYTHON_SHA256=b5796915dc45ff745cfb4e990a…   0B        buildkit.dockerfile.v0
+<missing>      2 days ago       ENV PYTHON_VERSION=3.12.16                      0B        buildkit.dockerfile.v0
+<missing>      2 days ago       ENV GPG_KEY=7169605F62C751356D054A26A821E680…   0B        buildkit.dockerfile.v0
+<missing>      2 days ago       RUN /bin/sh -c set -eux;  apt-get update;  a…   4.79MB    buildkit.dockerfile.v0
+<missing>      2 days ago       ENV LANG=C.UTF-8                                0B        buildkit.dockerfile.v0
+<missing>      2 days ago       ENV PATH=/usr/local/bin:/usr/local/sbin:/usr…   0B        buildkit.dockerfile.v0
+<missing>      3 days ago       # debian.sh --arch 'amd64' out/ 'trixie' '@1…   88MB      debuerreotype 0.18
+
+### $ docker ps --filter name=api-0488
+CONTAINER ID   IMAGE                     COMMAND           CREATED         STATUS         PORTS                    NAMES
+5740045f5954   minha-app-cloud:0488-v1   "python app.py"   4 seconds ago   Up 4 seconds   0.0.0.0:8080->8080/tcp   api-0488
+
+### $ curl -v http://localhost:8080/health
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+*   Trying [::1]:8080...
+* Immediate connect fail for ::1: Cannot assign requested address
+*   Trying 127.0.0.1:8080...
+* Connected to localhost (127.0.0.1) port 8080
+> GET /health HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+< HTTP/1.1 200 OK
+< Server: Werkzeug/3.1.9 Python/3.12.16
+< Date: Mon, 21 Dec 2026 13:28:19 GMT
+< Content-Type: application/json
+< Content-Length: 43
+< X-Aluno: 0488
+< Connection: close
+< 
+{ [43 bytes data]
+* Closing connection
+{"servico":"aluno-0488-api","status":"ok"}
+
+
+### $ docker exec api-0488 python -c '...' (GET /health de dentro do conteiner)
+200 0488 {"servico":"aluno-0488-api","status":"ok"}
+
+
+### $ docker exec api-0488 whoami
+appuser
+
+### $ docker exec api-0488 id
+uid=10488(appuser) gid=10488(appuser) groups=10488(appuser)
